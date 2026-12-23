@@ -1295,6 +1295,69 @@
       font-size: 14px;
     }
 
+    /* ── Support the tracker ─────────────────────────────── */
+    .support-section {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px 24px;
+      padding: 18px 22px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    .support-copy {
+      flex: 1 1 22rem;
+    }
+
+    .support-copy h2 {
+      font-family: 'DM Serif Display', serif;
+      font-size: 21px;
+      font-weight: 400;
+      margin-bottom: 4px;
+    }
+
+    .support-copy p {
+      color: var(--text-muted);
+      font-size: 14px;
+    }
+
+    .support-button {
+      min-height: 44px;
+      margin-top: 14px;
+      background: var(--gold-dim);
+      border: 1px solid var(--gold);
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .support-button:hover {
+      background: var(--surface2);
+    }
+
+    .support-button:focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 3px;
+    }
+
+    .support-qr {
+      color: var(--text-muted);
+      font-size: 12px;
+      text-align: center;
+    }
+
+    .support-qr img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+      margin-bottom: 4px;
+      padding: 16px;
+      background: #fff;
+      border-radius: 8px;
+    }
+
     /* ── Footer ──────────────────────────────────────────── */
     .footer {
       background: var(--surface);
