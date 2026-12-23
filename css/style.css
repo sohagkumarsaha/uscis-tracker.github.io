@@ -1325,16 +1325,18 @@
     }
 
     .support-button {
-      min-height: 44px;
+      display: inline-block;
+      max-width: 100%;
       margin-top: 14px;
-      background: var(--gold-dim);
-      border: 1px solid var(--gold);
-      color: var(--text);
-      text-decoration: none;
+      border-radius: 8px;
+      vertical-align: top;
     }
 
-    .support-button:hover {
-      background: var(--surface2);
+    .support-button img {
+      display: block;
+      width: 190px;
+      max-width: 100%;
+      height: auto;
     }
 
     .support-button:focus-visible {
